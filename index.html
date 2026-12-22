@@ -435,14 +435,15 @@ function study(j){
  let l=lessons[j],w=Math.floor(j/4)
  $('app').innerHTML=topBar(w,j%4)+`
  <h1>${l.title}</h1><p>${l.story}</p>
- <div class=panel><div class=row><small>01 / Trace the system</small><span class=sub id=step></span></div>
+ <div id=walkthrough class=panel><div class=row><small>01 / Trace the system</small><span class=sub id=step></span></div>
  <div class=nodes>${l.steps.map(([s],a)=>`<button class=node onclick="traceStep(${a})"><b>0${a+1}</b>${s}</button>`).join('')}</div>
  <p class=ex id=ex aria-live=polite></p><div class=row><button class=smallbtn id=prev onclick="traceStep(stage-1)">← Back</button><button class=btn id=stepper></button></div></div>
- <div class=panel id=lab><small>02 / Experiment · 50 XP</small><h2>${l.goal}</h2><p class=muted>Adjust the model and watch the result change. Try as many times as you like.</p>
+ <button id=jumpLab class=smallbtn onclick="labMode(true)">Skip to experiment →</button>
+ <div id=experiment hidden><div class=panel id=lab><div class=row><small>02 / Experiment · 50 XP</small><button class=smallbtn onclick="labMode(false)">← Review walkthrough</button></div><h2 id=objective tabindex="-1">${l.goal}</h2><p class=muted>Adjust the model and watch the result change. Try as many times as you like.</p>
  <div class=labbox><div>${l.knobs.map(([label,min,max,inc,v,a,b],k)=>`<label for=r${k}><span class=row>${label} <strong id=o${k}></strong></span></label>${a?`<div class=tabs>${[a,b].map((s,z)=>`<button style="flex:1;padding:10px 5px" id=toggle${k}${z} onclick="setKnob(${k},${z})">${s}</button>`).join('')}</div>`:''}<input ${a?'hidden style="display:none"':''} id=r${k} type=range min=${min} max=${max} step=${inc} value=${v} oninput="simulate()">`).join('')}</div><div class=screen id=out aria-live=polite></div></div>
  <details><summary>Show a hint</summary><p>${l.hint}</p></details><div id=solve></div></div>
  <div class=panel id=debrief hidden><small>03 / Explain the tradeoff</small><p style="margin-top:12px">${l.lesson}</p><h2>${l.prompt}</h2>${notes(j)}<div class=row><span class=sub>Optional notes · saved locally</span><button class=btn onclick="complete()">${state.done[j]?'Continue':'Complete lab'} ${arrow}</button></div></div>
- <footer><button onclick="openTask(${j%4===0?j?23+w:0:j-1})">${j?'← Previous':'Restart'}</button><button onclick="openTask(${j%4===3?24+w:j+1})">Skip ahead →</button></footer></section>`
+ </div><footer><button onclick="openTask(${j%4===0?j?23+w:0:j-1})">${j?'← Previous':'Restart'}</button><button onclick="openTask(${j%4===3?24+w:j+1})">Skip ahead →</button></footer></section>`
  document.querySelector('textarea').value=state.notes[j]||'';traceStep(0);simulate();scrollTo(0,0)
 }
 function traceStep(a){
@@ -451,7 +452,16 @@ function traceStep(a){
  $('step').textContent=(a+1)+' / '+l.steps.length;let label=l.steps[a][0];$('ex').textContent=(lexicon[label]?label+' ('+lexicon[label][0]+') — ':'')+l.steps[a][1];$('prev').disabled=!a
  let end=a===l.steps.length-1
  $('stepper').innerHTML=(end?'Try the lab':'Next step')+' '+arrow
- $('stepper').onclick=()=>end?$('lab').scrollIntoView({behavior:'smooth'}):traceStep(a+1)
+ $('stepper').onclick=()=>end?labMode(true):traceStep(a+1)
+}
+function labMode(open){
+ $('walkthrough').hidden=open
+ $('jumpLab').hidden=open
+ $('experiment').hidden=!open
+ const panel=$(open?'lab':'walkthrough')
+ const focus=open?$('objective'):panel.querySelector('.hot')
+ focus.focus({preventScroll:true})
+ panel.scrollIntoView({block:'start',behavior:'instant'})
 }
 function setKnob(k,z){$('r'+k).value=z;simulate()}
 function simulate(){
