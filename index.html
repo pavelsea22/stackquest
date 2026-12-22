@@ -6,8 +6,13 @@ nav{display:flex;align-items:center;gap:4px}nav button{color:#a8b5d1;font-size:1
 @media(max-width:950px){header{flex-wrap:wrap;height:auto;padding:12px 5% 6px}nav{width:100%;order:3;justify-content:center}nav button{flex:1;padding:11px 6px}.path{grid-template-columns:1fr}.unit p{min-height:0}.hero{padding:24px}.hero p{max-width:65%}.hero:after{background:linear-gradient(90deg,#111b31 35%,#111b31ac 67%,transparent)}}
 @media(max-width:740px){main{margin:22px auto}.hero{padding:145px 19px 22px;margin:15px 0 24px}.hero canvas{width:100%;height:190px;object-position:center 40%}.hero:after{background:linear-gradient(180deg,transparent 80px,#111b31 186px)}.hero p{max-width:100%;font-size:15px}.hero .btn{width:100%}.unit,.read .panel{padding:16px}.labbox{grid-template-columns:1fr;gap:8px}.nodes{display:grid;grid-template-columns:repeat(2,1fr)}.node{padding:11px 5px;font-size:14px}.read .row{gap:8px}.read .btn{width:100%}.read h2{font-size:20px}.tools button{padding:8px}.xp{font-size:12px}.brand{font-size:17px}.brand svg{width:26px}.unit h2{font-size:21px}.entry{font-size:14px}.screen strong{font-size:22px}.artbadge{width:60px;height:36px}}
 @media(max-width:370px){.brand svg{display:none}.xp{padding-left:4px;font-size:11px}.tools button{padding:6px}.unit .artbadge{display:none}}
+
+button.term,button.term:hover{display:inline;padding:0;margin:0;border:0;border-radius:2px;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:inherit;vertical-align:baseline;color:#83f1da;background:none;transform:none;text-decoration:underline dotted;text-underline-offset:.19em;cursor:help}
+button.term:hover,button.term:focus-visible{background:#284454;color:white}
+#glossary{max-height:82dvh;overflow:auto;padding:22px}#glossary h2{font-size:30px}#glossary h3{margin:8px 0;color:#87efd8}#glossary p{color:#c7d2e6}#glossary details{border-bottom:1px solid #2b3b55}#glossary summary{line-height:1.45;padding:13px 0}#glossary b{color:#7fead1}#searchTerms{padding:11px}nav button{white-space:nowrap}
+@media(max-width:1050px){header{flex-wrap:wrap;height:auto;padding:10px 5% 6px}nav{width:100%;order:3}nav button{flex:1;padding:11px 4px}}@media(max-width:370px){nav button{font-size:12px}}
 </style>
-<header><button class=brand onclick="selectMode('learn')"><svg width="34" height="36" viewBox="0 0 32 32" fill="#58ecc4"><path d="M1 9L16 1 31 9 16 17Z M1 14L16 22 31 14V19L16 27 1 19Z"/><path d="M1 22L16 30 31 22" stroke="#58ecc4" stroke-width="3" fill="none"/></svg><span>Stack<b>Quest</b></span></button><nav><button onclick="selectMode('learn')">Learn</button><button onclick="selectMode('interview')">Interview missions</button></nav><div class=tools><button id=guide onclick="help()"></button><button id=sound onclick="audioToggle()"></button><div class=xp id=xp></div></div></header>
+<header><button class=brand onclick="selectMode('learn')"><svg width="34" height="36" viewBox="0 0 32 32" fill="#58ecc4"><path d="M1 9L16 1 31 9 16 17Z M1 14L16 22 31 14V19L16 27 1 19Z"/><path d="M1 22L16 30 31 22" stroke="#58ecc4" stroke-width="3" fill="none"/></svg><span>Stack<b>Quest</b></span></button><nav><button onclick="selectMode('learn')">Learn</button><button onclick="selectMode('interview')">Interview missions</button><button onclick="dictionary()">Glossary</button></nav><div class=tools><button id=guide onclick="help()"></button><button id=sound onclick="audioToggle()"></button><div class=xp id=xp></div></div></header>
 <main id=app></main><dialog id=modal></dialog>
 <script>function paint(el,k){
 let c=el.getContext('2d'),s=412+k,r=()=>((s=s*16807%2147483647)/2147483647),w=240,h=144
@@ -76,7 +81,7 @@ function beep(f){if(state.mute)return;try{ctx ||= new AudioContext();let o=ctx.c
 function audioToggle(){state.mute=!state.mute;save();beep(620)}
 $('guide').innerHTML=icon('M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14')+' <span>How to play</span>';$('guide').ariaLabel='How to play'
 function popup(html){$('modal').innerHTML=html;$('modal').showModal()}
-function help(){popup('<div class=mono>FIELD GUIDE</div><h2>How to play</h2><p>Start in Learn. Follow a request, adjust a model and explain the tradeoff. Earn 50 XP per lab and 100 per studio once. Notes and progress stay in this browser. Studios are self-assessed.</p><p>For interview practice, choose a level and mission. Say your reasoning aloud before locking in each decision. The clock counts up for practice.</p><p>Earn 100 XP per correct decision. Estimates within 5% count. Principal adds two rounds on cross-team decisions and risk.</p><p>Finish with a spoken defense and self-review. Your highest completed score per mission and level counts toward total XP on this browser.</p><p>Original practice scenarios inspired by company products.</p><button class=btn onclick="modal.close()">Got it</button>')}
+function help(){popup('<div class=mono>FIELD GUIDE</div><h2>How to play</h2><p>Tap a dotted term to see its meaning. Open Glossary to search all terms. Start in Learn. Follow a request, adjust a model and explain the tradeoff. Earn 50 XP per lab and 100 per studio once. Notes and progress stay in this browser. Studios are self-assessed.</p><p>For interview practice, choose a level and mission. Say your reasoning aloud before locking in each decision. The clock counts up for practice.</p><p>Earn 100 XP per correct decision. Estimates within 5% count. Principal adds two rounds on cross-team decisions and risk.</p><p>Finish with a spoken defense and self-review. Your highest completed score per mission and level counts toward total XP on this browser.</p><p>Original practice scenarios inspired by company products.</p><button class=btn onclick="modal.close()">Got it</button>')}
 function home(level=state.level){
 if(active)return popup('<h2>Leave this mission?</h2><p>Current progress will be lost. Previous best scores are safe.</p><div class=row><button onclick="modal.close()">Stay</button><button class=btn onclick="modal.close();active=false;home()">Leave mission</button></div>')
 clearInterval(timer);state.level=level;save();let count=level?6:4
@@ -327,6 +332,74 @@ lab('Canaries and safe migrations',
 'Define stop conditions, sample size and ownership in advance. A rollback of code cannot undo incompatible data already written.',
 'Which release steps become irreversible, and how would you make them safer?')
 
+const lexicon={
+API:['Application Programming Interface','The contract two programs use to communicate. Your photo app requests an album and knows which fields the server will send back.'],
+CDN:['Content Delivery Network','Servers close to viewers that can deliver cached files. A nearby server can send a thumbnail without fetching it from the original server every time.'],
+DNS:['Domain Name System','Looks up the network address for a name like photos.example so the phone knows where to connect.'],
+GET:['HTTP read method','Asks for a representation of a resource, such as the list of photos in an album.'],
+HTTP:['Hypertext Transfer Protocol','Rules for sending requests and responses on the web. A phone sends a method, address and headers. The server replies with a status and often data.'],
+HTTPS:['Hypertext Transfer Protocol Secure','HTTP protected by TLS. It keeps requests and replies private in transit and lets the client verify the server.'],
+ID:['Identifier','A value that distinguishes one item from others in a particular context. Album 7 and album 8 have different IDs.'],
+IP:['Internet Protocol','The addressing and routing rules for sending packets between networks. An IP address tells the network where to send them.'],
+JSON:['JavaScript Object Notation','A text format for structured data. A server might return {"id":7,"title":"Sunset"} for a Swift app to decode.'],
+KB:['Kilobyte','1,000 bytes in these labs. A short response might be a few kilobytes.'],
+MB:['Megabyte','1,000 KB or one million bytes here. MB/s measures megabytes transferred per second.'],
+ms:['Millisecond','One thousandth of a second. A 250 ms delay is a quarter of a second.'],
+p99:['99th percentile','A threshold at or below which 99% of observations fall. With 100 sorted response times, these labs use the 99th value. It shows delays that an average can hide.'],
+POST:['HTTP submission method','Sends data for a server to process, often to create a resource. Retrying a creation request can produce duplicates unless the service prevents them.'],
+RPC:['Remote Procedure Call','Lets code call a function on another machine. Unlike a local call, the reply can get lost even if the function succeeded.'],
+RPS:['Requests per second','How many requests a service receives or handles each second. One tap may trigger several requests.'],
+SLI:['Service Level Indicator','A measurement of the service users actually experience, such as the percentage of uploads that succeed.'],
+SLO:['Service Level Objective','A target for that measurement over a time window, such as 99.9% successful uploads over 30 days.'],
+SQL:['Structured Query Language','A language for working with tables. SELECT chooses fields, FROM names a table, WHERE filters rows, ORDER BY sorts them, OFFSET skips rows and LIMIT caps the result count.'],
+DESC:['Descending order','A SQL sorting instruction. For a creation time, descending order puts the newest photo first.'],
+TB:['Terabyte','One million MB or one trillion bytes here. Useful for estimating whole libraries or daily upload volume.'],
+TCP:['Transmission Control Protocol','Delivers a reliable, ordered stream of bytes between two endpoints. It resends missing data. It does not encrypt the stream by itself.'],
+TLS:['Transport Layer Security','Protects data traveling between your app and a server. The app checks the server’s identity and both sides agree on keys that keep messages private and detect tampering. A new connection may need an extra round trip for this handshake.'],
+TTL:['Time to Live','How long a cached copy can be reused before expiry. A longer lifetime saves work but can keep an old album title visible for longer.'],
+UI:['User Interface','The parts of an app a person sees or interacts with, such as the photo grid or an upload progress bar.'],
+URL:['Uniform Resource Locator','An address for a resource. In https://photos.example/albums/7 the scheme is https, the host is photos.example and the path is /albums/7.'],
+URLSession:['Apple networking API','The Apple framework class that manages tasks such as fetching data, uploading a video or downloading a file.'],
+WebSockets:['WebSocket connections','Long-lived connections that let either side send messages. An editor can receive live changes without repeatedly asking for updates.'],
+XP:['Experience points','Your StackQuest score. Completed labs, design studios and interview bests contribute points.']
+}
+const aliases={IDs:'ID',URLs:'URL',CDNs:'CDN',SELECT:'SQL',OFFSET:'SQL',LIMIT:'SQL',WHERE:'SQL'}
+const termPattern=new RegExp('\\b('+[...Object.keys(lexicon),...Object.keys(aliases)].join('|')+')\\b','g')
+const glossary=document.createElement('dialog')
+glossary.id='glossary';glossary.setAttribute('aria-labelledby','wordTitle')
+document.body.append(glossary)
+glossary.addEventListener('click',e=>{if(e.target===glossary){let r=glossary.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)glossary.close()}})
+function dictionary(word){
+ let key=aliases[word]||word,entry=lexicon[key]
+ glossary.innerHTML='<div class="row"><span class=mono>FIELD GUIDE</span><button aria-label="Close glossary" onclick="glossary.close()">✕</button></div>'+(entry?
+ '<h2 id=wordTitle>'+key+'</h2><h3>'+entry[0]+'</h3><p></p><div class=row><button onclick="dictionary()">All terms</button><button class=btn onclick="glossary.close()">Got it</button></div>':
+ '<h2 id=wordTitle>Glossary</h2><input id=searchTerms type=search aria-label="Find a term" placeholder="Search terms or definitions"><div id=definitions></div>')
+ if(entry)glossary.querySelector('p').textContent=entry[1]
+ else{
+ let input=$('searchTerms')
+ input.oninput=()=>{$('definitions').innerHTML=Object.keys(lexicon).sort((a,b)=>a.localeCompare(b)).filter(k=>[k,...lexicon[k]].join(' ').toLowerCase().includes(input.value.trim().toLowerCase())).map(k=>'<details><summary><b>'+k+'</b> · '+lexicon[k][0]+'</summary><p>'+lexicon[k][1]+'</p></details>').join('')||'<p>No matching terms.</p>'}
+ input.oninput()
+ }
+ if(!glossary.open)glossary.showModal()
+ glossary.scrollTop=0
+ if(!entry)$('searchTerms').focus();else glossary.querySelector('button').focus()
+}
+function linkTerms(root){
+ let walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),texts=[],node
+ while(node=walker.nextNode())if(!node.parentElement.closest('button,textarea,input,summary,label,small,svg,.mono,[contenteditable]')&&node.data.search(termPattern)!==-1)texts.push(node)
+ for(let t of texts){
+ let frag=document.createDocumentFragment(),off=0
+ for(let m of t.data.matchAll(termPattern)){
+ let word=m[0],key=aliases[word]||word,[name,desc]=lexicon[key],b=document.createElement('button')
+ b.className='term';b.textContent=word;b.title=name+' — '+desc;b.setAttribute('aria-label',word+' — '+name);b.setAttribute('aria-haspopup','dialog')
+ b.onclick=()=>dictionary(key);frag.append(t.data.slice(off,m.index),b);off=m.index+word.length
+ }
+ frag.append(t.data.slice(off));t.replaceWith(frag)
+ }
+}
+const termsObserver=new MutationObserver(()=>{termsObserver.disconnect();linkTerms($('app'));termsObserver.observe($('app'),{childList:true,subtree:true})})
+termsObserver.observe($('app'),{childList:true,subtree:true})
+
 state.done ||= {}
 state.notes ||= {}
 state.boss ||= {}
@@ -375,7 +448,7 @@ function study(j){
 function traceStep(a){
  let l=lessons[current];stage=a;visited.add(a)
  document.querySelectorAll('.node').forEach((e,n)=>{e.classList.toggle('hot',a===n);e.setAttribute('aria-pressed',a===n)})
- $('step').textContent=(a+1)+' / '+l.steps.length;$('ex').textContent=l.steps[a][1];$('prev').disabled=!a
+ $('step').textContent=(a+1)+' / '+l.steps.length;let label=l.steps[a][0];$('ex').textContent=(lexicon[label]?label+' ('+lexicon[label][0]+') — ':'')+l.steps[a][1];$('prev').disabled=!a
  let end=a===l.steps.length-1
  $('stepper').innerHTML=(end?'Try the lab':'Next step')+' '+arrow
  $('stepper').onclick=()=>end?$('lab').scrollIntoView({behavior:'smooth'}):traceStep(a+1)
