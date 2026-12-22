@@ -2,8 +2,12 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 15%,#19214055,transparent 65%),#090e1b;color:#f4f5ff;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}button,select,textarea,input{font:inherit;color:inherit}button,select{cursor:pointer;background:none;border:0;font-weight:600;border-radius:9px;padding:12px 16px;transition:.16s}button:hover{background:#26324a;transform:translateY(-2px)}button:focus-visible{outline:3px solid white}header,.row,.brand,.btn,.tools,.tabs,footer{display:flex;align-items:center;gap:12px}header,.row,footer{justify-content:space-between}header{height:78px;border-bottom:1px solid #263049;background:#0b1120;padding:0 max(5%,(100% - 1180px)/2)}.brand{font-size:22px;font-weight:800;letter-spacing:-.8px;padding:0}.brand b,.mint{color:#58ecc4}svg{vertical-align:middle}.tools button{font-size:14px;color:#c4cde3;padding:9px}.xp,.mono,small,.tag{font:bold 12px ui-monospace,Menlo,monospace;letter-spacing:1px}.xp{color:#ffcf68;border-left:1px solid #34405a;padding:5px 0 5px 22px;font-size:14px}main{max-width:1180px;width:90%;margin:56px auto}.mono{color:#58ecc4;letter-spacing:2px}h1{font-size:clamp(36px,4vw,56px);letter-spacing:-.055em;margin:12px 0 10px;line-height:1.08}p{color:#a9b5ce;line-height:1.55;margin:0}.intro{align-items:flex-end;margin-bottom:34px}.tabs{padding:5px;background:#11192b;border:1px solid #2a344c;border-radius:12px;gap:2px}.tabs button{font-size:14px;color:#a8b3cd;padding:11px 20px}.tabs .on{background:#29364f;color:white;box-shadow:inset 0 0 0 1px #3e4b66}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}article,.panel,dialog{border-radius:18px;border:1px solid #2b3650;background:#121b2e;overflow:hidden}article{display:flex;flex-direction:column;transition:.2s}article:hover{border-color:var(--c);transform:translateY(-4px)}.scene{position:relative}canvas{display:block;width:100%;image-rendering:pixelated}.tag{position:absolute;left:16px;top:16px;padding:7px 10px;background:#080e20dc;border-radius:6px;border:1px solid #ffffff35;font-size:11px}.body{padding:24px;display:flex;flex:1;flex-direction:column}small{color:var(--c);text-transform:uppercase}h2{font-size:26px;letter-spacing:-.8px;margin:10px 0}article p{font-size:15px;flex:1}.stats{display:flex;gap:18px;margin:22px 0;color:#b6c2d9;font-size:13px}.stats svg{margin-right:5px}.btn{justify-content:center;background:var(--c,#58ecc4);color:#091224;padding:14px 18px;font-size:15px}.btn:hover{background:var(--c,#58ecc4);filter:brightness(1.1)}footer{margin:28px 0;color:#8d9bb7;font-size:14px}footer button{color:#c6d1e8;font-size:14px}dialog{color:white;width:min(520px,94%);padding:30px;overflow:auto}dialog::backdrop{background:#030715c9;backdrop-filter:blur(6px)}dialog p{margin:16px 0}#play{max-width:860px;margin:auto}.panel{padding:clamp(18px,4vw,36px);margin:18px 0}.track{display:flex;gap:6px;margin:22px 0}.track i{height:6px;background:#2e3a52;flex:1;border-radius:5px}.track .lit{background:var(--c)}.choice,textarea,input{display:block;width:100%;text-align:left;background:#0e1628;border:1px solid #32415c;margin:12px 0;padding:16px;border-radius:10px;font-weight:450;line-height:1.5}.choice b{color:var(--c);margin-right:14px}.chosen{border-color:var(--c);background:#223047}.choice:disabled{cursor:default;transform:none}.btn:disabled{opacity:.4;cursor:default}#play p{margin:14px 0}.flow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:20px 0}.flow span{background:#22314a;padding:10px;border-radius:6px;font:13px monospace}summary{cursor:pointer;padding:10px 0}textarea{resize:vertical}label{display:block;margin:16px 0;line-height:1.5}input[type=checkbox]{display:inline;width:auto;accent-color:#58ecc4;margin:0 10px 0 0}#clock{font:14px monospace}#play h2{line-height:1.25}strong{color:#fff}
 @media(max-width:900px){.grid{gap:12px}.body{padding:16px}.intro{align-items:start;flex-direction:column}.stats{gap:8px}h2{font-size:22px}main{margin:32px auto}}@media(max-width:740px){.grid{grid-template-columns:1fr;gap:22px}main{max-width:480px}.tools span{display:none}.tools{gap:0}.xp{padding-left:9px}.brand{font-size:18px;gap:6px}header{height:65px}.body{padding:22px}footer{flex-wrap:wrap}.row{flex-wrap:wrap}.intro{margin-bottom:20px}}
+nav{display:flex;align-items:center;gap:4px}nav button{color:#a8b5d1;font-size:14px}nav .sel{background:#1e3341;color:#70f5d5}main{margin:36px auto}header{gap:6px}.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;background:#121d32;border:1px solid #364563;padding:36px;margin:24px 0 32px}.hero canvas{position:absolute;right:0;top:0;width:56%;height:100%;z-index:-2;object-fit:cover}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#111b31 43%,transparent 83%);z-index:-1}.hero p{max-width:50%;margin:12px 0 22px}.hero h1{font-size:clamp(30px,3.4vw,46px)}.hero button{display:inline-flex}.path{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:16px}.unit{padding:22px 24px;border:1px solid #2b3852;border-radius:16px;background:#121b2e}.unit p{min-height:50px;font-size:15px;margin-bottom:8px}.entry{border-radius:0;border-top:1px solid #26334c;display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:13px 2px;font-size:15px}.entry b,.node b{font: bold 12px monospace;color:var(--c)}.entry span{margin-left:auto;color:var(--c)}.unit small{font-size:11px}.bar{background:#29334d;border-radius:6px;height:6px;overflow:hidden}.bar div{background:var(--c,#58ecc4);height:100%;transition:width .25s}.read{max-width:920px;margin:auto;--c:#58ecc4}.read h1{font-size:clamp(30px,4vw,44px)}.read p{color:#c1cce1}.read .panel{padding:24px;margin-top:18px}.nodes{display:flex;gap:10px;margin:14px 0}.node{flex:1;position:relative;background:#0b1426;border:1px solid #31405c;color:#cfdbec;padding:16px 5px;min-width:0}.node b{display:block;margin-bottom:6px}.node.hot{border-color:var(--c);color:white;background:#233349}.node.hot:after{content:'';position:absolute;bottom:-2px;left:0;width:100%;height:4px;border-radius:8px;background:var(--c)}.ex{min-height:70px;overflow-wrap:anywhere}.labbox{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center;margin-top:16px}.screen{padding:20px;border:1px solid #344565;background:#091325;border-radius:12px}.screen strong{display:block;font:700 26px monospace;margin:12px 0;color:var(--c)}.screen p,.muted{font-size:14px}.read label{font-size:15px;margin:10px 0}.read input[type=range]{accent-color:var(--c);padding:0;margin:4px 0;cursor:pointer;min-height:30px}.pass{border-color:#58ecc4}.read details{margin:8px 0}.read summary{color:var(--c);font-size:15px;font-weight:600}.read .row{flex-wrap:wrap}.read textarea{font-size:16px}.read button:disabled{cursor:default;opacity:.55}.sub{font-size:14px;color:#b6c6e0}.mono,small{line-height:1.45}.artbadge{width:80px;height:48px;border-radius:8px}.read .btn{white-space:normal}.read .mono{color:var(--c)}.read h2{line-height:1.28}.smallbtn{font-size:14px;padding:12px 8px}#modal h2{line-height:1.2}.tools span{white-space:nowrap}
+@media(max-width:950px){header{flex-wrap:wrap;height:auto;padding:12px 5% 6px}nav{width:100%;order:3;justify-content:center}nav button{flex:1;padding:11px 6px}.path{grid-template-columns:1fr}.unit p{min-height:0}.hero{padding:24px}.hero p{max-width:65%}.hero:after{background:linear-gradient(90deg,#111b31 35%,#111b31ac 67%,transparent)}}
+@media(max-width:740px){main{margin:22px auto}.hero{padding:145px 19px 22px;margin:15px 0 24px}.hero canvas{width:100%;height:190px;object-position:center 40%}.hero:after{background:linear-gradient(180deg,transparent 80px,#111b31 186px)}.hero p{max-width:100%;font-size:15px}.hero .btn{width:100%}.unit,.read .panel{padding:16px}.labbox{grid-template-columns:1fr;gap:8px}.nodes{display:grid;grid-template-columns:repeat(2,1fr)}.node{padding:11px 5px;font-size:14px}.read .row{gap:8px}.read .btn{width:100%}.read h2{font-size:20px}.tools button{padding:8px}.xp{font-size:12px}.brand{font-size:17px}.brand svg{width:26px}.unit h2{font-size:21px}.entry{font-size:14px}.screen strong{font-size:22px}.artbadge{width:60px;height:36px}}
+@media(max-width:370px){.brand svg{display:none}.xp{padding-left:4px;font-size:11px}.tools button{padding:6px}.unit .artbadge{display:none}}
 </style>
-<header><button class=brand onclick="home()"><svg width="34" height="36" viewBox="0 0 32 32" fill="#58ecc4"><path d="M1 9L16 1 31 9 16 17Z M1 14L16 22 31 14V19L16 27 1 19Z"/><path d="M1 22L16 30 31 22" stroke="#58ecc4" stroke-width="3" fill="none"/></svg><span>Stack<b>Quest</b></span></button><div class=tools><button id=guide onclick="help()"></button><button id=sound onclick="audioToggle()"></button><div class=xp id=xp></div></div></header>
+<header><button class=brand onclick="selectMode('learn')"><svg width="34" height="36" viewBox="0 0 32 32" fill="#58ecc4"><path d="M1 9L16 1 31 9 16 17Z M1 14L16 22 31 14V19L16 27 1 19Z"/><path d="M1 22L16 30 31 22" stroke="#58ecc4" stroke-width="3" fill="none"/></svg><span>Stack<b>Quest</b></span></button><nav><button onclick="selectMode('learn')">Learn</button><button onclick="selectMode('interview')">Interview missions</button></nav><div class=tools><button id=guide onclick="help()"></button><button id=sound onclick="audioToggle()"></button><div class=xp id=xp></div></div></header>
 <main id=app></main><dialog id=modal></dialog>
 <script>function paint(el,k){
 let c=el.getContext('2d'),s=412+k,r=()=>((s=s*16807%2147483647)/2147483647),w=240,h=144
@@ -67,18 +71,18 @@ for(let i=0;i<70;i++){let x=r()*240,y=118+r()*26;if(c.getImageData(x,y,1,1).data
 let state;try{state=JSON.parse(localStorage.sq3)}catch{}state ||= {best:{},level:0,mute:true}
 let m,qs,i,points,report,start,timer,ctx,active=false
 const $=id=>document.getElementById(id),icon=(d,size=18)=>'<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>',arrow=icon('M4 12h16m-6-6 6 6-6 6'),time=icon('M12 2a10 10 0 1 0 .01 0M12 6v6l4 2',16),layers=icon('M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',16)
-function save(){try{localStorage.sq3=JSON.stringify(state)}catch{}$('xp').innerHTML='⚡ '+Object.values(state.best).reduce((a,b)=>a+b,0)+' XP';$('sound').innerHTML=icon('M3 9h4l5-5v16l-5-5H3z'+(state.mute?'M16 9l6 6m0-6-6 6':'M16 8q4 4 0 8M19 5q7 7 0 14'));$('sound').ariaLabel=$('sound').title=state.mute?'Enable sound':'Mute sound'}
+function save(){try{localStorage.sq3=JSON.stringify(state)}catch{}$('xp').innerHTML='⚡ '+(learnXP()+Object.values(state.best).reduce((a,b)=>a+b,0))+' XP';$('sound').innerHTML=icon('M3 9h4l5-5v16l-5-5H3z'+(state.mute?'M16 9l6 6m0-6-6 6':'M16 8q4 4 0 8M19 5q7 7 0 14'));$('sound').ariaLabel=$('sound').title=state.mute?'Enable sound':'Mute sound'}
 function beep(f){if(state.mute)return;try{ctx ||= new AudioContext();let o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.type='triangle';o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(.12,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.32);o.start();o.stop(ctx.currentTime+.33)}catch{}}
 function audioToggle(){state.mute=!state.mute;save();beep(620)}
 $('guide').innerHTML=icon('M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14')+' <span>How to play</span>';$('guide').ariaLabel='How to play'
 function popup(html){$('modal').innerHTML=html;$('modal').showModal()}
-function help(){popup('<div class=mono>FIELD GUIDE</div><h2>How to play</h2><p>Choose a level and mission. Say your reasoning aloud before locking in each decision. The clock counts up for practice.</p><p>Earn 100 XP per correct decision. Estimates within 5% count. Principal adds two rounds on cross-team decisions and risk.</p><p>Finish with a spoken defense and self-review. Your highest completed score per mission and level counts toward total XP on this browser.</p><p>Original practice scenarios inspired by company products.</p><button class=btn onclick="modal.close()">Got it</button>')}
+function help(){popup('<div class=mono>FIELD GUIDE</div><h2>How to play</h2><p>Start in Learn. Follow a request, adjust a model and explain the tradeoff. Earn 50 XP per lab and 100 per studio once. Notes and progress stay in this browser. Studios are self-assessed.</p><p>For interview practice, choose a level and mission. Say your reasoning aloud before locking in each decision. The clock counts up for practice.</p><p>Earn 100 XP per correct decision. Estimates within 5% count. Principal adds two rounds on cross-team decisions and risk.</p><p>Finish with a spoken defense and self-review. Your highest completed score per mission and level counts toward total XP on this browser.</p><p>Original practice scenarios inspired by company products.</p><button class=btn onclick="modal.close()">Got it</button>')}
 function home(level=state.level){
 if(active)return popup('<h2>Leave this mission?</h2><p>Current progress will be lost. Previous best scores are safe.</p><div class=row><button onclick="modal.close()">Stay</button><button class=btn onclick="modal.close();active=false;home()">Leave mission</button></div>')
 clearInterval(timer);state.level=level;save();let count=level?6:4
-$('app').innerHTML=`<div class="row intro"><div><div class=mono>SYSTEM DESIGN SIMULATOR</div><h1>Choose your mission</h1><p>Design at scale, survive production incidents, and defend your decisions.</p></div><div class=tabs>${['Senior','Principal'].map((x,j)=>`<button class="${level==j?'on':''}" aria-pressed="${level==j}" onclick="home(${j})">${x}</button>`).join('')}</div></div><div class=grid>${missions.map(([co,name,desc,col],j)=>`<article style="--c:${col}"><div class=scene><canvas width=240 height=144></canvas><div class=tag>MISSION 0${j+1}</div></div><div class=body><small>${co} inspired</small><h2>${name}</h2><p>${desc}</p><div class=stats><span>${layers} ${count+1} rounds</span><span>${time} ${level?25:15} min</span></div><button class=btn onclick="begin(${j})">${state.best[level+'-'+j]!=null?'Replay · '+state.best[level+'-'+j]+' XP':'Start mission'} ${arrow}</button></div></article>`).join('')}</div><footer><span>${missions.filter((_,j)=>state.best[level+'-'+j]!=null).length} of 3 missions completed</span><button onclick="scores()">${icon('M7 3h10v6a5 5 0 0 1-10 0zM7 5H3q0 7 5 6M17 5h4q0 7-5 6M12 14v6m-5 1h10')} My progress</button></footer>`
+$('app').innerHTML=`<div class="row intro"><div><div class=mono>SYSTEM DESIGN SIMULATOR</div><h1>Interview missions</h1><p>Design at scale, survive production incidents, and defend your decisions.</p></div><div class=tabs>${['Senior','Principal'].map((x,j)=>`<button class="${level==j?'on':''}" aria-pressed="${level==j}" onclick="home(${j})">${x}</button>`).join('')}</div></div><div class=grid>${missions.map(([co,name,desc,col],j)=>`<article style="--c:${col}"><div class=scene><canvas width=240 height=144></canvas><div class=tag>MISSION 0${j+1}</div></div><div class=body><small>${co} inspired</small><h2>${name}</h2><p>${desc}</p><div class=stats><span>${layers} ${count+1} rounds</span><span>${time} ${level?25:15} min</span></div><button class=btn onclick="begin(${j})">${state.best[level+'-'+j]!=null?'Replay · '+state.best[level+'-'+j]+' XP':'Start mission'} ${arrow}</button></div></article>`).join('')}</div><footer><span>${missions.filter((_,j)=>state.best[level+'-'+j]!=null).length} of 3 missions completed</span><button onclick="scores()">${icon('M7 3h10v6a5 5 0 0 1-10 0zM7 5H3q0 7 5 6M17 5h4q0 7-5 6M12 14v6m-5 1h10')} My progress</button></footer>`
 document.querySelectorAll('canvas').forEach(paint);scrollTo(0,0)}
-function scores(){popup('<h2>Personal bests</h2>'+['Senior','Principal'].map((l,k)=>'<p class=mono>'+l+'</p>'+missions.map((x,j)=>'<p class=row>'+x[1]+'<strong>'+(state.best[k+'-'+j]??'—')+' / '+(k?600:400)+'</strong></p>').join('')).join('')+'<button class=btn onclick="modal.close()">Close</button>')}
+function scores(){popup('<h2>Personal bests</h2><p>'+learnXP()+' learning XP · '+count(state.done)+'/24 labs · '+count(state.boss)+'/6 studios</p>'+['Senior','Principal'].map((l,k)=>'<p class=mono>'+l+'</p>'+missions.map((x,j)=>'<p class=row>'+x[1]+'<strong>'+(state.best[k+'-'+j]??'—')+' / '+(k?600:400)+'</strong></p>').join('')).join('')+'<button class=btn onclick="modal.close()">Close</button>')}
 function begin(j){active=true;m=j;qs=missions[m][5].slice(0,state.level?6:4);i=points=0;report=[];start=Date.now();clearInterval(timer);timer=setInterval(()=>{if($('clock'))$('clock').textContent=elapsed()},1000);beep(440);round()}
 function elapsed(){return new Date(Date.now()-start).toISOString().slice(11,19)}
 let labels=['Scope','Capacity','Architecture','Incident','Constraints','Rollout'],order,selection
@@ -95,5 +99,307 @@ function flow(){return '<div class=flow>'+missions[m][4].split(' → ').map(x=>'
 function rubric(b){b.remove();$('result').innerHTML=flow()+'<p>Check each point you covered. This is self-assessed and does not affect XP.</p>'+missions[m][6].slice(0,state.level?4:3).map(x=>'<label><input type=checkbox>'+x+'</label>').join('')+'<button class=btn onclick="finish()">Finish mission</button>';$('result').scrollIntoView({block:'nearest'})}
 function finish(){active=false;clearInterval(timer);let key=state.level+'-'+m;state.best[key]=Math.max(points,state.best[key]||0);save();beep(880);let misses=[...document.querySelectorAll('label')].filter(x=>!x.firstChild.checked).map(x=>x.textContent),notes=document.querySelector('textarea').value
 $('play').innerHTML=`<div class=panel><small>${missions[m][1]} · ${elapsed()}</small><h1>Mission complete</h1><h2>${points} / ${qs.length*100} XP</h2><p>${misses.length?'Practice next':'Defense checklist complete'}</p>${misses.map(x=>'<p>• '+x+'</p>').join('')}<p id=notes></p>${report.map(([ok,v],j)=>`<details><summary>${ok?'✓':'↻'} ${labels[j]}</summary><p>${qs[j][0]}</p><p>Your answer · ${v}</p><strong>Target · ${qs[j][1]}</strong><p>${qs[j].at(-1)}</p></details>`).join('')}<hr style="border:1px solid #29364f;margin:24px 0"><div class=row><button onclick="home()">Missions</button><button onclick="begin(m)">Retry</button><button class=btn onclick="begin((m+1)%3)">Next mission ${arrow}</button></div></div>`;$('notes').textContent=notes;scrollTo(0,0)}
-home()
+const worlds=[
+['The first request','Follow a photo app from a tap to the server and back.','Sketch the first load of a private album. Include one error and a safe recovery path.','Show DNS, a secure connection and an authorized GET. Return a page of metadata with thumbnail URLs. Preserve cached photos if a refresh fails. Explain which work can overlap.'],
+['Build the backend','Store photos, protect access and handle concurrent changes.','Two devices rename an album offline. Design the write endpoint, database check and conflict experience.','Send the last seen version with the update. Check membership and conditionally update in one transaction. On conflict, show both names and let the user retry against the new version.'],
+['Scale out','Estimate demand and keep the app fast under load.','An album goes viral. Explain how you would protect the database and keep private media private.','Estimate peak requests and bytes separately. Spread stateless requests, cache shareable data and serve versioned images at the edge after authorization. Size for cold caches and monitor misses.'],
+['Background jobs','Build a resilient thumbnail processing pipeline.','The client times out after submitting an upload. A worker crashes after storing the thumbnail. Walk through both retries.','Reuse the upload key, return the stored job ID and dispatch through a transactional outbox. Redeliver unacknowledged work. Publish output under a deterministic versioned key and acknowledge after durable completion.'],
+['Distributed data','Keep multiple copies and devices in sync.','A phone comes online after months away while one region is isolated. What can it safely read and write?','Rebuild expired sync state from a consistent snapshot plus later changes. Keep pending edits separate. Show stale reads explicitly and keep drafts until a quorum can commit authoritative changes.'],
+['Run it in production','Measure reliability and practice safe launches.','A new feed doubles latency for a small cohort during a regional outage. Lead the first ten minutes.','Pause rollout, compare cohort tail latency and error rates, protect healthy regions with admission limits and roll back compatible readers. Assign incident roles and communicate impact. Verify recovery by cohort.']
+]
+const lessons=[]
+function lab(title,story,steps,knobs,goal,model,hint,lesson,prompt){lessons.push({title,story,steps:steps.split('|').map(s=>s.split('~')),knobs,goal,model,hint,lesson,prompt})}
+const f=x=>Number(x.toFixed(2)).toLocaleString('en-US')
+lab('What happens after a tap?',
+'Your app calls URLSession to open an album. A request is a message asking a server to do work. Latency is the time until a result comes back. On a cold connection several conversations happen before you even get the photo list.',
+'Phone~Your app asks for https://photos.example/albums/7. The hostname identifies the service.|DNS~The Domain Name System looks up an IP address. A cached answer can skip this trip.|TLS~The phone opens a connection and verifies the server certificate. TLS protects the conversation. A warm connection skips setup.|API~The application programming interface defines what requests mean. Here the server takes 40 ms to find the album, then sends a small reply.',
+[['Round trip (ms)',10,150,10,80],['Reuse connection',0,1,1,0,'Cold','Warm']],
+'Keep the response under 150 ms on an 80 ms round trip or slower.',
+(r,w)=>[r*(w?1:4)+40+' ms',r*(w?1:4)+40<150&&r>=80,'Assume '+(w?'1 request':'1 DNS + 1 TCP + 1 TLS + 1 request')+' × '+r+' ms + 40 ms server work. Small payload, no packet loss.'],
+'Keep the round trip at 80 ms and reuse the connection.',
+'At 80 ms a cold start costs 360 ms. Reuse cuts that to 120 ms. Actual handshakes vary by transport and caching.',
+'If server work shrinks to 5 ms, why might cellular users still see a slow first load?')
+lab('HTTP and API contracts',
+'HTTP gives a request a method, path, headers and optional body. GET reads a resource. POST often creates one. The response includes a status and often JSON, the structured data your app decodes into models. Decide what the app actually needs.',
+'GET~GET /albums/7/photos?limit=40 asks for a collection. Put authentication in a header.|Handler~The server checks access, fetches records and selects fields. A missing required field can break older decoders.|JSON~200 OK might return {"items":[{"id":9,"thumb":"/t/9"}],"next":"abc"}. Keep original image bytes out of this list.|UI~Decode, render visible rows, then fetch thumbnails as needed. Handle 404 missing and 503 unavailable differently.',
+[['Photos returned',10,100,10,60],['Fields per row',0,1,1,1,'Summary','Full']],
+'Return at least 40 photos in at most 100 KB.',
+(n,d)=>[n*(d?12:2)+' KB',n>=40&&n*(d?12:2)<=100,n+' rows × '+(d?12:2)+' KB of JSON. Excludes image downloads.'],
+'Use summary fields for 40 or 50 photos.',
+'A small stable response reduces transfer and decoding work. Fetch details on demand. Add optional fields before making them required.',
+'Which fields would you guarantee for a grid versus a full-screen viewer?')
+lab('Pagination without duplicates',
+'Pagination splits a long list into pages. An offset skips a number of rows. A cursor marks the last sort key you received. When new photos arrive at the top, the same offset may point to a different item.',
+'Page 1~You read photos 100 down to 91, newest first. Photo 91 is your anchor.|Insert~New photos arrive before number 100. Already seen items slide down.|Page 2~OFFSET 10 skips the first ten current rows. A cursor asks for IDs below 91. Assume IDs strictly increase with creation time.',
+[['New photos',0,10,1,4],['Page strategy',0,1,1,0,'Offset','Cursor']],
+'Insert at least five photos and keep the next page free of duplicates.',
+(n,c)=>[(c?0:n)+' repeats',n>=5&&!!c,'Page 2 now returns '+(90+(c?0:n))+' through '+(81+(c?0:n))+'. You already saw 100 through 91.'],
+'Insert five and keep the last seen ID as the cursor.',
+'For timestamps use a unique tie-breaker such as (created_at, id) and a matching index. A cursor alone cannot freeze a changing sort order.',
+'What would a cursor contain if two photos have the same timestamp?')
+lab('Sequential vs parallel work',
+'Awaiting one request before starting the next creates a dependency, even when the data is independent. A screen needs an album first, then three independent panels. Parallel work can shorten the critical path, the chain that determines finish time.',
+'Album~Access and album lookup take 80 ms. Every panel depends on this result.|Panels~Comments, likes and tags take 120, 90 and 60 ms. A free slot starts the next panel in that order.|Render~The screen waits for all panels. Rendering adds 20 ms. A progressive UI could show the album earlier.',
+[['Parallel slots',1,3,1,1]],
+'Finish within 260 ms using the fewest slots.',
+n=>[[0,370,250,220][n]+' ms',n===2,'80 + '+['','120 + 90 + 60','max(120, 90 + 60)','max(120, 90, 60)'][n]+' + 20 ms.'],
+'Two slots let tags start when likes finish.',
+'Parallel requests share resources. Bound concurrency and cancel work for screens the user leaves. Separate essential content from optional panels.',
+'Which panel should block the first render?')
+lab('Tables, keys and indexes',
+'A relational database stores rows in tables. A primary key identifies one row. A foreign key links a photo to its album. An index is a second, ordered way to find rows, like the index of a book. It costs storage and write work.',
+'Query~SELECT id FROM photos WHERE album_id = 7 ORDER BY created_at DESC, id DESC LIMIT 20.|Index~An index on (album_id, created_at DESC, id DESC) groups the album and puts its newest rows first.|Read~Assume a covering index contains every field needed. Otherwise the engine may also fetch table rows.',
+[['Table rows (thousands)',10,100,10,50],['Access path',0,1,1,0,'Scan','Index']],
+'Inspect fewer than 100 entries for a table of at least 80,000 rows.',
+(n,b)=>[f(b?24:n*1000)+' entries',b&&n>=80,b?'Model: 4 tree steps + 20 matching entries.':'No useful order. Scan '+f(n*1000)+' rows to identify the newest 20.'],
+'Select the index and grow the table.',
+'Design indexes around query patterns. Verify with the database query plan. For key-only reads a key-value store can simplify access, but joins and constraints may become application work.',
+'Which additional query would this index serve poorly?')
+lab('Transactions and lost updates',
+'Two devices read version 7 of an album. Both edit its title. A transaction groups changes so they commit together or roll back. A transaction alone at a common isolation level may still let a stale edit overwrite a newer one.',
+'Read~Both phones cache version 7. Device A submits Sunset. Device B submits Coast.|Write~A commits version 8. With optimistic concurrency, B updates only WHERE version = 7 and increments the version in the same statement.|Conflict~Zero affected rows means B was stale. Return a precondition failure and let B reload or merge.',
+[['Concurrent edits',2,6,1,3],['Write rule',0,1,1,0,'Overwrite','Check version']],
+'Make every conflict visible when at least three devices edit version 7.',
+(n,b)=>[(b?0:n-1)+' silent losses',b&&n>=3,b?'One accepted. '+(n-1)+' stale writes rejected for reconciliation.':'All '+n+' writes succeed. Only the last title survives.'],
+'Use an atomic version check.',
+'Optimistic checks work well for rare conflicts. A hot counter may need an atomic increment. Avoid holding a database lock while someone edits offline.',
+'What should the UI do with a rejected local edit?')
+lab('Identity and permissions',
+'Authentication establishes who is calling. Authorization decides whether that identity may read this album. A signed-in app can still request another user’s album by changing its ID. Check permissions server-side on every protected path.',
+'Session~A valid access token identifies the caller. Reject invalid credentials with 401.|Policy~Look up album membership for this caller. A valid identity without access can receive 403 or a deliberate 404.|Media~A signed URL grants temporary access to a file. A copied URL may work until expiry unless the serving layer checks revocation.',
+[['URL lifetime (minutes)',1,30,1,20],['Check membership',0,1,1,0,'Login only','Per album']],
+'Block unauthorized requests and limit previously issued links to five minutes of exposure.',
+(n,b)=>[b?n+' min window':'Access leak',b&&n<=5,b?'Worst case: membership is revoked just after link issuance. The existing URL lasts up to '+n+' minutes.':'Any signed-in account can request a link for album 7.'],
+'Check album membership before issuing a short-lived link.',
+'Short expiry bounds access to future downloads. It cannot retract saved copies. Immediate revocation needs a check at the point of delivery.',
+'Where would you enforce revocation for an image already cached at the edge?')
+lab('Blobs and resumable uploads',
+'Object storage keeps large byte sequences under keys. A database keeps searchable metadata and references. A multipart upload splits one large video into pieces so an interrupted transfer can resume.',
+'Create~The API checks quota and issues scoped upload permissions. The phone sends bytes directly to object storage.|Parts~Each part has an ID and integrity check. After a disconnect, retry only the interrupted part.|Publish~Verify completion and ownership before committing the visible database record. Expire abandoned partial uploads.',
+[['Part size (MB)',5,100,5,100]],
+'Send a 600 MB video in at most 30 parts with at most 25 MB to retransmit per failed part.',
+n=>[Math.ceil(600/n)+' parts',Math.ceil(600/n)<=30&&n<=25,'Round up 600 ÷ '+n+'. Worst-case retry is '+n+' MB. Smaller pieces add requests.'],
+'Try a part size between 20 and 25 MB.',
+'Separate a control path for metadata from a data path for bytes. Budget for partial failures between the two stores.',
+'What if upload succeeds but the metadata write fails?')
+lab('Estimate your traffic',
+'Start with usage, not machines. Requests per second (RPS) measure throughput. Daily active users × requests per user gives daily demand. Divide by 86,400 seconds for the average and estimate how much busier peak time gets.',
+'Usage~2.16 million people open the app each day. Count API requests, not taps.|Peak~Assume the busiest second runs at four times average traffic. In practice use measurements or state a range.|Capacity~One server sustains 1,000 requests/s in a load test. Target at most 70% to leave headroom.',
+[['Requests per user per day',10,60,10,30],['Servers',1,10,1,2]],
+'Support 40 requests per user per day at peak with the minimum fleet for 70% utilization or less.',
+(n,b)=>[f(n*10/b)+'% busy',n===40&&b===6,f(n*25)+' average RPS × 4 = '+f(n*100)+' peak RPS. Divide by '+f(b*1000)+' fleet capacity.'],
+'4,000 peak requests/s ÷ 700 per server. Round up.',
+'Check units and estimate reads, writes, bytes and retention separately. Multiply bytes per day by retention days and replica count before compression.',
+'How would an evening-only launch change your peak estimate?')
+lab('Load balancing and failover',
+'A load balancer routes traffic to healthy servers. Horizontal scaling means adding servers. Vertical scaling means making one server bigger. Requests are easier to move when a user session can be reconstructed on any healthy machine.',
+'Gateway~Health checks remove an unhealthy host after a delay. Assume removal has completed.|Fleet~Traffic is divided evenly across the survivors. Each can process 500 requests/s.|Session~If the only session copy was on the failed server, affected users lose their session even if capacity is sufficient.',
+[['Servers before failure',2,8,1,4],['Session storage',0,1,1,0,'Local','Shared']],
+'After losing one server, keep sessions and serve 2,000 RPS with at least 20% spare capacity.',
+(n,b)=>[f(2000/(n-1)/5)+'% busy',n>=6&&b,(n-1)+' healthy × 500 RPS. '+(b?'Shared session store assumed healthy.':'Sessions on the failed host are lost.')],
+'Use shared sessions and at least five survivors.',
+'A shared store needs its own redundancy. Sticky routing keeps a user on one host but cannot restore a dead host’s state.',
+'What happens while a health check is still deciding that a host failed?')
+lab('Caching and freshness',
+'A cache keeps a cheaper copy of data. On a hit the copy is usable. On a miss the application reads the database and fills the cache. Time to live (TTL) limits how long a copy is reused.',
+'Request~One popular public album receives 100 requests every second.|Cache~Assume constant traffic and one coalesced refill at expiry. All other requests hit. Ignore refill time.|Database~Longer TTL reduces reads but increases how long an edit might be invisible. Invalidation can evict the key on edits.',
+[['TTL (seconds)',1,30,1,2]],
+'Average at most 0.2 database reads/s while keeping worst-case staleness at or below 8 seconds.',
+n=>[f(1/n)+' reads/s',n>=5&&n<=8,'One refill every '+n+' seconds. Hit rate ≈ '+f(100-1/n)+'%. Stale for up to '+n+' seconds.'],
+'Try a five-second lifetime.',
+'Many simultaneous misses can overload the origin. Let one request rebuild each key and spread expiry times. Never share personalized results under a public key.',
+'How would you guarantee the editor immediately sees their own change?')
+lab('CDNs and bandwidth',
+'A content delivery network (CDN) stores copies near viewers. The origin supplies missing bytes. A CDN reduces origin traffic, but a giant image still costs the phone bandwidth. Resize media for its display size.',
+'Device~A grid needs small thumbnails. Fetch the original only when the viewer zooms.|Edge~Use versioned URLs for immutable bytes. Authenticate requests before serving private content, even on a cache hit.|Origin~10,000 images/s reach the edge. Only misses reach the origin in this model. Use decimal MB.',
+[['Image size (KB)',50,500,50,400],['Edge hits (%)',50,95,5,70]],
+'Keep images at least 100 KB for this quality target and origin traffic at most 100 MB/s.',
+(n,b)=>[f(n*10*(100-b)/100)+' MB/s',n>=100&&n*10*(100-b)/100<=100,f(n*10)+' MB/s to devices × '+(100-b)+'% misses.'],
+'Try 100 KB thumbnails with a 90% hit rate.',
+'Bandwidth and request rate are different limits. Cache popular objects, version edits and monitor cost per delivered byte.',
+'What happens to origin traffic after a global cache purge?')
+lab('Queues and worker pools',
+'The phone needs an upload receipt quickly. Rendering thumbnails can happen later. A durable queue holds jobs until workers process them. The API can return 202 Accepted with a job ID so the app can check progress.',
+'Producer~After an upload commits, publish a job. A transactional outbox writes a pending event alongside the record so a publisher can safely retry.|Queue~A burst left 600 jobs waiting. More keep arriving. A queue buys time but does not create processing capacity.|Workers~Each worker processes 10 jobs/s. Drain time equals backlog divided by spare throughput.',
+[['New jobs/s',20,80,10,50],['Workers',1,12,1,4]],
+'Drain the burst in 30 seconds or less with at least 50 new jobs/s.',
+(n,b)=>[b*10>n?f(600/(b*10-n))+' s':b*10===n?'Stalled':'Growing',b*10-n>=20,b*10+' processed/s − '+n+' incoming/s = '+(b*10-n)+' spare/s.'],
+'At 50 arrivals/s, use seven workers.',
+'Scale on age of the oldest job as well as queue length. Bound ingestion if downstream systems cannot catch up. This is backpressure.',
+'How should the app display a job that is accepted but incomplete?')
+lab('Timeouts and retries',
+'A timeout means the caller stopped waiting. The server may still finish. A retry can rescue a transient failure or overload a struggling dependency. Set one deadline for the whole user action.',
+'Client~The UI has 800 ms. Leave 100 ms for rendering.|Attempts~The first call times out. Wait 100 ms, then make one more attempt. In production add random jitter to avoid synchronized retries.|Service~A healthy request needs at least 250 ms in this model. Assume the second succeeds if allowed enough time.',
+[['Per-attempt timeout (ms)',100,600,50,500]],
+'Allow two attempts of at least 250 ms each without exceeding the 800 ms total budget.',
+n=>[2*n+200+' ms',n>=250&&2*n+200<=800,'2 × '+n+' + 100 wait + 100 render. '+(n<250?'Healthy calls time out.':'Healthy calls fit.')],
+'Try 250 or 300 ms.',
+'Retry transient failures within the remaining budget. Three attempts at each of three nested layers could multiply to 27 calls. Choose one retry owner.',
+'Which failures should fail immediately instead of retrying?')
+lab('Exactly one visible effect',
+'An idempotent operation has the same intended effect when repeated. If the server creates a photo but the reply is lost, the phone must identify its retry as the same logical action.',
+'Phone~Generate one operation ID for the upload and persist it across app restarts.|API~Scope the key by user and operation. Reject different payloads that reuse the same key.|Commit~A unique constraint and transaction bind the key to the created record. Replays return the stored result.',
+[['Total deliveries',2,8,1,3],['Operation ID',0,1,1,0,'New each time','Reuse']],
+'Survive five or more deliveries with just one photo record.',
+(n,b)=>[(b?1:n)+' created',n>=5&&b,b?'One commit, '+(n-1)+' replays. Keys remain valid for this entire experiment.':'Each delivery looks like a new action.'],
+'Keep one ID for all retries of the same upload.',
+'The network can deliver more than once. The database can still enforce one effect within the key retention window. External effects need their own deduplication.',
+'Why is checking for a key and then inserting in separate unprotected steps unsafe?')
+lab('Poison jobs and recovery',
+'A corrupt file crashes the decoder every time. A poison job is a message that repeatedly fails. If a worker keeps retrying the head of a queue, healthy jobs behind it can starve.',
+'Queue~There is one worker and one corrupt job before 20 good jobs. Each attempt costs one second.|Worker~Retry failures up to a limit. Acknowledge successful jobs only after their output is durable.|Quarantine~Move exhausted jobs to a dead-letter queue for inspection and safe replay. Alert the owner and surface a failed status.',
+[['Attempt limit',1,10,1,8],['On exhaustion',0,1,1,0,'Keep retrying','Quarantine']],
+'Allow at least two attempts for transient failures and finish the 20 good jobs within 24 seconds.',
+(n,b)=>[b?n+20+' s':'Blocked',b&&n>=2&&n<=4,b?n+' failed attempts + 20 good jobs.':'The bad job stays at the front indefinitely.'],
+'Quarantine after two to four attempts.',
+'Quarantine lets unrelated work progress. If strict ordering is required, isolate the affected key and repair gaps before replay.',
+'Which identifiers and diagnostics should travel with a failed job?')
+lab('Replication and stale reads',
+'Replication keeps copies of the same data on multiple servers. A leader accepts writes. Followers replay its changes, often asynchronously. A read from a follower may briefly show the old title after a successful rename.',
+'Write~The leader commits version 8 at time zero. A follower still has version 7.|Replay~The follower receives version 8 after 400 ms. Lag varies under load.|Read~For read-your-writes, send a minimum version with the request. Fall back to the leader when the replica is behind.',
+[['Read after write (ms)',0,800,100,100],['Route',0,1,1,0,'Follower','Version aware']],
+'Show version 8 within 200 ms of the write. Assume negligible read time.',
+(n,b)=>[b||n>=400?'Version 8':'Version 7',n<=200&&b,n<400?(b?'The follower is behind. Read from the leader.':'Replica lag hides the edit.'):'The follower has caught up.'],
+'Use version-aware routing before the follower catches up.',
+'Replication can improve availability and read capacity. Asynchronous failover may lose recent acknowledged writes. Copies also replicate accidental deletes, so keep separate backups.',
+'When is an older read fine and when is it dangerous?')
+lab('Sharding and hot keys',
+'Sharding splits different rows across machines. A shard key decides where a row lives. Hashing album IDs keeps related photos together, but one extremely popular album still lands on one shard.',
+'Key~A viral album gets 8,000 writes/s. Ignore other traffic. Each shard can handle 2,500 writes/s.|Bucket~Add a bucket based on photo ID. Assume even distribution and one independent shard per bucket.|Read~A full album listing must now query all its buckets and merge results in order.',
+[['Buckets for this album',1,8,1,1]],
+'Keep every shard below 2,500 writes/s while contacting the fewest shards per album read.',
+n=>[f(8000/n)+' writes/s',n===4,'8,000 ÷ '+n+' per shard. Each list request merges '+n+' streams.'],
+'Three buckets still exceed capacity. Try four.',
+'Splitting a hot key trades write capacity for read complexity. More buckets cannot split writes to a single indivisible record without changing its representation.',
+'How would you paginate a merged feed across four shards?')
+lab('Consensus during a partition',
+'A network partition means groups of servers cannot communicate. A consensus protocol lets replicas agree on an ordered log. In a majority-based system only a group containing more than half the voters can elect a leader and commit new entries.',
+'Voters~A stable configuration of five voters requires three votes. Any two majorities overlap.|Failure~Voters on one side lose contact with the others. Assume a healthy leader can be elected wherever a majority is reachable.|Client~Without a majority, keep a draft locally and signal pending status. Do not claim the edit is committed.',
+[['Reachable voters',1,5,1,2],['Client response',0,1,1,1,'Local draft','Confirm commit']],
+'Simulate losing three of five voters and keep editing without a false confirmation.',
+(n,b)=>[n>=3?(b?'Committed':'Draft'):b?'Unsafe claim':'Pending',n===2&&!b,n+' of 5 reachable. '+(n>=3?'Majority available.':'Cannot commit a new log entry.')],
+'Set reachable voters to two and save a local draft.',
+'When partitioned, requiring a single authoritative history sacrifices some write availability. Conflict-tolerant operations may instead merge later under explicit rules.',
+'Which album operations can merge safely and which need a single decision?')
+lab('Offline sync and change feeds',
+'A change feed lists updates since a saved position, called a cursor. Deletions need markers called tombstones so offline devices learn what disappeared. Once history expires, a client cannot infer whether a missing item was deleted.',
+'Device~The phone holds an old local copy plus edits that have never been sent.|Feed~The server retains 30 days of events. An older cursor cannot prove that it has seen every deletion.|Snapshot~Take a consistent baseline with a cursor, then replay newer changes. Reconcile pending edits separately before replacing local state.',
+[['Days offline',1,90,1,45],['Recovery',0,1,1,0,'Deltas only','Snapshot + tail']],
+'Recover after at least 60 days offline without reviving deleted items.',
+(n,b)=>[n>30&&!b?'History gap':b?'Rebuilt':'Caught up',n>=60&&b,n>30?'Missing '+(n-30)+' days of event history. '+(b?'The snapshot covers the gap.':'Deltas cannot cover it.'):'The cursor is still valid.'],
+'Rebuild from a fresh baseline after 60 days.',
+'A push notification can wake a client but may be missed. Always reconcile against durable state. Avoid replacing unsent local work during a full sync.',
+'What happens if another edit arrives while you download the snapshot?')
+lab('Tail latency and observability',
+'An average can hide a terrible experience. A percentile is a threshold covering a fraction of requests. Here p99 is the 99th fastest of 100 sorted responses. One slow dependency can dominate a screen that waits for everything.',
+'Metrics~Track request rate, errors, duration and resource saturation over time. Split by app version and region.|Trace~A distributed trace connects spans of work for one request across services. Look for the slowest dependent chain.|Logs~Use a request ID to locate individual failures without logging private contents. Compare a slow trace with a healthy one.',
+[['Slow requests per 100',1,10,1,5],['Slow path (ms)',200,1200,100,900]],
+'With at least three slow requests, bring p99 down to 300 ms or less.',
+(n,b)=>[(n>1?b:100)+' ms p99',n>=3&&b<=300,(100-n)+' requests at 100 ms and '+n+' at '+b+' ms. Average = '+f(100+(b-100)*n/100)+' ms.'],
+'Reduce the slow path to 300 ms. Compare that with changing only its frequency.',
+'For one slow request in this sample p99 still looks healthy. Monitor multiple percentiles and errors. Averages of per-host percentiles are misleading.',
+'How would you distinguish network latency from a slow database query?')
+lab('Reliability and error budgets',
+'A service level indicator (SLI) measures an outcome. A service level objective (SLO) sets a target over time. An error budget is the amount of failure the target permits. Define what counts as success before choosing a number.',
+'Measure~Here success means a minute with working uploads. The window is exactly 30 days, or 43,200 minutes.|Budget~99.9% availability permits 0.1% downtime, or 43.2 minutes. Real teams often count good requests instead.|Decision~Incidents already consumed 28 minutes. Reserve at least 5 minutes after planned maintenance.',
+[['Maintenance (min)',0,30,1,20]],
+'Schedule at least eight minutes of downtime and preserve five minutes of budget.',
+n=>[f(43.2-28-n)+' min left',n>=8&&43.2-28-n>=5,'43.2 allowed − 28 used − '+n+' planned. Negative means the objective is missed.'],
+'Choose eight to ten minutes.',
+'A budget helps prioritize reliability work. Fast burn calls for immediate protection. Design rolling changes to avoid planned downtime where possible.',
+'Would a minute-based objective represent a peak-hour outage fairly?')
+lab('Protect a failing region',
+'When a region fails, routing all traffic elsewhere can overwhelm the survivor. Load shedding deliberately rejects less important work so critical requests can finish. A circuit breaker temporarily stops calls to a dependency that keeps failing.',
+'Demand~The survivor receives 600 essential saves/s and 800 optional preview jobs/s. Each costs one unit.|Admission~Protect saves first. Reject or defer previews before they consume scarce resources. Bound queues and communicate retry timing.|Recovery~The survivor can process 1,000 units/s. Leave 10% headroom. Gradually probe failed dependencies and restore traffic.',
+[['Previews admitted (%)',0,100,5,100]],
+'Keep all saves and as many previews as possible without exceeding 900 units/s.',
+n=>[600+n*8+' units/s',n===35,'600 saves + '+n*8+' previews. '+(800-n*8)+' previews/s deferred. Controls move in 5% steps.'],
+'300 units remain for previews. Round 37.5% down to an available setting.',
+'Prioritize by user impact. Isolate critical pools, cap expensive tenants and avoid synchronized retries. Measure rejected work as well as successful latency.',
+'How will you prevent deferred work from causing a second outage?')
+lab('Canaries and safe migrations',
+'A canary rollout exposes a small share of traffic to a new version. Compare it to a control group. Global metrics can hide harm. When changing stored data, introduce compatible readers before switching writers and keep a recovery path.',
+'Expand~Add the new format, ship readers that understand both and backfill existing records. Verify at matching checkpoints.|Canary~The old version fails 0.1% of requests. A bug makes the new one fail 5%. Assume exactly these rates in each cohort.|Act~Pause if the canary exceeds 1%. Roll traffic back to compatible readers. Remove the old format only after the rollback window.',
+[['Traffic on new version (%)',1,50,1,5],['Decision',0,1,1,0,'Expand','Roll back']],
+'Find a rollout where global errors stay below 0.5% but the canary breaches 1%. Take the safe action.',
+(n,b)=>[f(.1+4.9*n/100)+'% global',.1+4.9*n/100<.5&&b,'Weighted rate = 0.1% × '+(100-n)+'% + 5% × '+n+'%. Canary alone is at 5%.'],
+'Try 5% traffic. Judge the new cohort on its own.',
+'Define stop conditions, sample size and ownership in advance. A rollback of code cannot undo incompatible data already written.',
+'Which release steps become irreversible, and how would you make them safer?')
+
+state.done ||= {}
+state.notes ||= {}
+state.boss ||= {}
+let tabMode='learn',current=0,stage=0,visited,solved=false
+const colors=['#61edc6','#c5a2ff','#ffb47a','#84caff','#f3a8d3','#ffcf77']
+const count=o=>Object.keys(o).length,learnXP=()=>count(state.done)*50+count(state.boss)*100
+const num=x=>String(x+1).padStart(2,'0')
+function selectMode(mode){
+ if(active){popup('<h2>Leave this mission?</h2><p>Current progress will be lost. Your previous scores are safe.</p><div class=row><button onclick="modal.close()">Stay</button><button class=btn onclick="modal.close();active=false;selectMode(\''+mode+'\')">Leave mission</button></div>');return}
+ tabMode=mode;clearInterval(timer);save()
+ document.querySelectorAll('nav button').forEach((x,n)=>x.classList.toggle('sel',n===(mode==='learn'?0:1)))
+ if(mode==='learn')mapView();else home()
+}
+function nextTask(){
+ for(let w=0;w<6;w++){for(let j=4*w;j<4*w+4;j++)if(!state.done[j])return j
+ if(!state.boss[w])return 24+w}
+ return 30
+}
+function openTask(n){if(n===30)selectMode('interview');else if(n>=24)boss(n-24);else study(n)}
+function mapView(){
+ let n=nextTask(),w=n>=24?n-24:Math.floor(n/4),total=count(state.done)+count(state.boss)
+ $('app').innerHTML=`<div class=row><div class=mono>LEARNING PATH</div><span class=sub>${count(state.done)}/24 labs · ${count(state.boss)}/6 design studios</span></div>
+ <div class=hero><canvas width=240 height=144></canvas><div class=mono>${n===30?'PATH COMPLETE':'CHAPTER '+num(w)+' / '+(w<2?'FOUNDATIONS':w<4?'INTERMEDIATE':'ADVANCED')}</div><h1>${total||n>=24?(n===30?'Ready for an interview?':n>=24?'Design studio':lessons[n].title):'From tap to server'}</h1><p>${n===30?'Put your system design skills to work across three interview missions.':!total?'Build a photo app from the first network request to a global service. Learn each concept, then experiment with a working model.':worlds[w][1]}</p><button class=btn onclick="openTask(${n})">${n===30?'Try interview mode':total?'Continue learning':'Start learning'} ${arrow}</button></div>
+ <div class=row><h2>Explore the chapters</h2><span class=sub>${learnXP()} learning XP</span></div><div class=bar><div style="width:${total/30*100}%"></div></div>
+ <div class=path>${worlds.map(([title,summary],j)=>`<section class=unit style="--c:${colors[j]}"><div class=row><div><small>0${j+1} / ${j<2?'Foundations':j<4?'Intermediate':'Advanced'}</small><h2>${title}</h2></div><canvas class=artbadge width=240 height=144></canvas></div><p>${summary}</p>${Array.from({length:5},(_,k)=>{let index=k===4?24+j:j*4+k,done=k===4?state.boss[j]:state.done[index];return `<button class=entry onclick="openTask(${index})"><b>${done?'✓':k===4?'◆':num(index)}</b>${k===4?'Design studio':lessons[index].title}<span>${index===n?'Next →':'→'}</span></button>`}).join('')}</section>`).join('')}</div><footer>Progress and notes stay in this browser.<button onclick="scores()">My progress</button></footer>`
+ document.querySelectorAll('canvas').forEach((c,k)=>{paint(c,k? [1,0,2,1,0,2][k-1]:[1,0,2][w%3]);if(k>3)c.style.filter='hue-rotate(75deg)'})
+ scrollTo(0,0)
+}
+function topBar(w,t){return `<section class=read style="--c:${colors[w]}"><div class=row><button class=smallbtn onclick="mapView()">← Chapters</button><span class=sub>${worlds[w][0]}</span></div><div class=bar style="margin:12px 0 24px"><div style="width:${(t+1)*20}%"></div></div><div class=mono>CHAPTER ${num(w)} / ${t===4?'DESIGN STUDIO':'LAB '+(t+1)+' OF 4'}</div>`}
+function notes(id){return `<textarea rows=3 aria-label="Practice notes" placeholder="Write your reasoning here or explain it aloud…" oninput="state.notes['${id}']=this.value;save()"></textarea>`}
+function study(j){
+ current=j;stage=0;visited=new Set();solved=false
+ let l=lessons[j],w=Math.floor(j/4)
+ $('app').innerHTML=topBar(w,j%4)+`
+ <h1>${l.title}</h1><p>${l.story}</p>
+ <div class=panel><div class=row><small>01 / Trace the system</small><span class=sub id=step></span></div>
+ <div class=nodes>${l.steps.map(([s],a)=>`<button class=node onclick="traceStep(${a})"><b>0${a+1}</b>${s}</button>`).join('')}</div>
+ <p class=ex id=ex aria-live=polite></p><div class=row><button class=smallbtn id=prev onclick="traceStep(stage-1)">← Back</button><button class=btn id=stepper></button></div></div>
+ <div class=panel id=lab><small>02 / Experiment · 50 XP</small><h2>${l.goal}</h2><p class=muted>Adjust the model and watch the result change. Try as many times as you like.</p>
+ <div class=labbox><div>${l.knobs.map(([label,min,max,inc,v,a,b],k)=>`<label for=r${k}><span class=row>${label} <strong id=o${k}></strong></span></label>${a?`<div class=tabs>${[a,b].map((s,z)=>`<button style="flex:1;padding:10px 5px" id=toggle${k}${z} onclick="setKnob(${k},${z})">${s}</button>`).join('')}</div>`:''}<input ${a?'hidden style="display:none"':''} id=r${k} type=range min=${min} max=${max} step=${inc} value=${v} oninput="simulate()">`).join('')}</div><div class=screen id=out aria-live=polite></div></div>
+ <details><summary>Show a hint</summary><p>${l.hint}</p></details><div id=solve></div></div>
+ <div class=panel id=debrief hidden><small>03 / Explain the tradeoff</small><p style="margin-top:12px">${l.lesson}</p><h2>${l.prompt}</h2>${notes(j)}<div class=row><span class=sub>Optional notes · saved locally</span><button class=btn onclick="complete()">${state.done[j]?'Continue':'Complete lab'} ${arrow}</button></div></div>
+ <footer><button onclick="openTask(${j%4===0?j?23+w:0:j-1})">${j?'← Previous':'Restart'}</button><button onclick="openTask(${j%4===3?24+w:j+1})">Skip ahead →</button></footer></section>`
+ document.querySelector('textarea').value=state.notes[j]||'';traceStep(0);simulate();scrollTo(0,0)
+}
+function traceStep(a){
+ let l=lessons[current];stage=a;visited.add(a)
+ document.querySelectorAll('.node').forEach((e,n)=>{e.classList.toggle('hot',a===n);e.setAttribute('aria-pressed',a===n)})
+ $('step').textContent=(a+1)+' / '+l.steps.length;$('ex').textContent=l.steps[a][1];$('prev').disabled=!a
+ let end=a===l.steps.length-1
+ $('stepper').innerHTML=(end?'Try the lab':'Next step')+' '+arrow
+ $('stepper').onclick=()=>end?$('lab').scrollIntoView({behavior:'smooth'}):traceStep(a+1)
+}
+function setKnob(k,z){$('r'+k).value=z;simulate()}
+function simulate(){
+ let l=lessons[current],values=l.knobs.map((kn,k)=>{let v=+$('r'+k).value
+ $('o'+k).textContent=kn[5]?'':f(v)
+ if(kn[5])for(let z=0;z<2;z++){let b=$('toggle'+k+z);b.classList.toggle('on',z===v);b.setAttribute('aria-pressed',z===v)}
+ return v})
+ let [metric,ok,why]=l.model(...values)
+ $('out').classList.toggle('pass',!!ok)
+ $('out').innerHTML='<small style="color:'+(ok?'#58ecc4':'#ffcb85')+'">'+(ok?'✓ Target reached':'Live result')+'</small><strong>'+metric+'</strong><p>'+why+'</p>'
+ if(ok&&!solved){solved=true;beep(660)}
+ $('solve').innerHTML=solved?'<button class=btn onclick="reveal()">Review the tradeoff '+arrow+'</button>':''
+}
+function reveal(){$('debrief').hidden=false;$('debrief').scrollIntoView({behavior:'smooth',block:'center'})}
+function complete(){if(!solved)return;state.done[current]=1;save();beep(880);openTask(current%4===3?24+Math.floor(current/4):current+1)}
+function boss(w){
+ let id='b'+w
+ $('app').innerHTML=topBar(w,4)+`<h1>${worlds[w][0]}</h1><p>Use the four ideas together. Spend a few minutes drawing or talking through your solution before comparing it with one possible approach.</p><div class=panel><small>Design brief · 100 XP</small><h2>${worlds[w][2]}</h2>${notes(id)}<details ontoggle="if(this.open)$('doneBoss').disabled=false"><summary>Compare with a sample design</summary><p>${worlds[w][3]}</p><h2>Self-review</h2><p>Did you state your assumptions, trace a failure and explain the cost of your choice? Revise your notes if needed.</p></details><button class=btn id=doneBoss disabled onclick="finishBoss(${w})">Finish studio ${arrow}</button></div></section>`
+ document.querySelector('textarea').value=state.notes[id]||'';scrollTo(0,0)
+}
+function finishBoss(w){state.boss[w]=1;save();beep(940);mapView();popup('<div class=mono>◆ STUDIO COMPLETE</div><h2>'+worlds[w][0]+'</h2><p>'+learnXP()+' learning XP · '+count(state.done)+' labs complete</p><button class=btn onclick="modal.close();openTask(nextTask())">'+(nextTask()===30?'Start interview practice':'Continue path')+' →</button>')}
+selectMode('learn')
+
 </script></html>
